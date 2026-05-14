@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+color charcoal
+color folk_red
+color indigo_blue
+color leaf_green
+color turmeric_yellow
+color warm_surface
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style AppTheme

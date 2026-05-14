@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="charcoal">#231F20</color>
+    <color name="folk_red">#9E1B32</color>
+    <color name="indigo_blue">#1E4E8C</color>
+    <color name="leaf_green">#2E7D32</color>
+    <color name="turmeric_yellow">#F4B400</color>
+    <color name="warm_surface">#FFF8EA</color>
+    <string name="app_name">Kalavidara-Balaga</string>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/folk_red</item>
+        <item name="android:navigationBarColor">@color/warm_surface</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>

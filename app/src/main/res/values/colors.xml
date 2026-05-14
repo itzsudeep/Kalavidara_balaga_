@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="folk_red">#9E1B32</color>
+    <color name="turmeric_yellow">#F4B400</color>
+    <color name="leaf_green">#2E7D32</color>
+    <color name="indigo_blue">#1E4E8C</color>
+    <color name="charcoal">#231F20</color>
+    <color name="warm_surface">#FFF8EA</color>
+</resources>
